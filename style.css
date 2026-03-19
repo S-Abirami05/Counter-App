@@ -1,0 +1,36 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: large;
+    color:rgb(9, 9, 9);
+    text-align:center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    weight: 0px;
+}
+.container{
+    background-color: rgb(34, 164, 182);
+    text-shadow: 0cap;
+    text-align: center;
+    text-indent: 0%;
+    width: 300px;
+    gap: initial;
+    border-color: rgb(162, 20, 20);
+    padding: 40px;
+    border-radius: 20px;
+    background-origin: padding-box;
+}
+.h1{
+    font-size: medium;
+    margin: 20px 10px;
+}
+button{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px 30px;
+    box-shadow: rgb(247, 40, 157);
+    font-size: 30px;
+    cursor:pointer;
+    margin: 20px;
+
+}
